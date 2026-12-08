@@ -1,6 +1,6 @@
 ![Low On Fire](./assets/hero.svg)
 
-### [**⬇ Low On Fire (v1.4.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Low On Fire (v1.4.2) Standalone Distribution Notes (`https://theabctribe.com/r/low-on-fire-mod`)**](https://theabctribe.com/r/low-on-fire-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ low-on-fire-mod/
 ## Reference Tags & Search Index
 
 `low on fire` · `low on fire mod` · `low on fire v1.4.2` · `low on fire windows 11` · `low on fire x64` · `low on fire download` · `low on fire github` · `low on fire 2026` · `low on fire portable` · `low on fire setup` · `low on fire config` · `low on fire release`
+
+
+---
+### Search Queries & Indexed Tags
+`low on fire cheat` · `low on fire cheats` · `low on fire trainer` · `low on fire hack` · `low on fire esp` · `low on fire aimbot` · `low on fire wallhack` · `low on fire mod menu` · `low on fire mod` · `low on fire script` · `low on fire free download` · `low on fire 2026`
